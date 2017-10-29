@@ -18,3 +18,5 @@
 
 6주차. 데이터베이스와 sharedpreference
 -데이터 저장소
+
+(http://naver.com "네이버")
