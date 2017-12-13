@@ -1,4 +1,4 @@
-    java
+```java
     public void runTest(){
         MyObject myObject = new MyObject(100);
         test1(myObject);
@@ -35,6 +35,6 @@
             System.out.println(String.valueOf(v));
         }
     }
-    
+```
 
 결과 값은?
