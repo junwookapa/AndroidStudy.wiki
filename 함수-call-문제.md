@@ -1,5 +1,6 @@
-<pre>
-public void runTest(){
+<pre><code>
+  <blockquote>
+    public void runTest(){
         MyObject myObject = new MyObject(100);
         test1(myObject);
         myObject.print();
@@ -35,6 +36,7 @@ public void runTest(){
             System.out.println(String.valueOf(v));
         }
     }
-<code>
+  </blockquote>
+</code></pre>
 
 결과 값은?
